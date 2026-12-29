@@ -1,0 +1,18 @@
+{
+	"FileVersion": 3,
+	"EngineAssociation": "5.4",
+	"Category": "",
+	"Description": "Chamber of Fates - Tactical Revolver Roguelike built in pure UE5 C++ and Slate",
+	"Modules": [
+		{
+			"Name": "ChamberOfFates",
+			"Type": "Runtime",
+			"LoadingPhase": "Default",
+			"AdditionalDependencies": [
+				"Engine",
+				"Slate",
+				"SlateCore"
+			]
+		}
+	]
+}
